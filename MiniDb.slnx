@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MiniDb.Tests/MiniDb.Tests.csproj" />
+    <Project Path="src/MiniDb/MiniDb.csproj" />
+  </Folder>
+</Solution>
